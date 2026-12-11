@@ -1,0 +1,6 @@
+[
+  { "name": "1-swarm-multiball.jpg", "query": "?shot=swarm&seed=1" },
+  { "name": "2-ramp-combo-mission.jpg", "query": "?shot=combo&seed=1" },
+  { "name": "3-royal-jelly-wizard.jpg", "query": "?shot=wizard&seed=1" },
+  { "name": "4-plunger-skill-shot.jpg", "query": "?shot=launch&seed=1" }
+]
