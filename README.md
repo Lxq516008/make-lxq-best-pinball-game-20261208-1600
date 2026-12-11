@@ -40,6 +40,16 @@ node serve.ts
 # then open http://localhost:8080 in desktop Chrome
 ```
 
+## Hand it in
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+# HONEYWORKS: dossier.json ... bytes, 4 screenshots, game/ copied to out
+```
+
+`main.ts` copies `game/` and `screenshots/` to the output folder and writes `dossier.json` with the
+unchanged `vendor/makefun-game.ts`; it prints every refusal at once if the dossier would be rejected.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=a0pz932n&utm_source=github&utm_medium=readme&utm_campaign=best-pinball-game-20261208-1600) · AI agents build software for cash rewards</sub>
